@@ -46,3 +46,7 @@ Financování projektu bude realizováno pomocí grantů a sponzorů. Jedná se 
 
 ## Příjmy
 Příjmy budou vzhledem k statusu neziskové organizace nulové. Nicméně stále pomáháme dobré věci.
+
+# Další analýzy
+* [SWOT analýza](https://github.com/marekklement/Librarius/wiki/SWOT-anal%C3%BDza)
+* [FURPS analýza](https://github.com/marekklement/Librarius/wiki/FURPS-anal%C3%BDza)

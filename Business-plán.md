@@ -50,3 +50,6 @@ Příjmy budou vzhledem k statusu neziskové organizace nulové. Nicméně stál
 # Další analýzy
 * [SWOT analýza](https://github.com/marekklement/Librarius/wiki/SWOT-anal%C3%BDza)
 * [FURPS analýza](https://github.com/marekklement/Librarius/wiki/FURPS-anal%C3%BDza)
+
+# UML diagram
+* [UML Librarius](https://github.com/marekklement/Librarius/blob/develop/Documentation/UML/Librarius_UML.xml)

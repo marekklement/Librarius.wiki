@@ -37,6 +37,7 @@ Vytvoření největšího antikvariátu v České Republice.
 * Při platu průměrně 350,-/h máme výdaje 1260*350 = 441 000,-
 * Průměrně při počtu 5 programátorů stráví na tomto projektu jeden 31,5 mandays
 * Dalším výdajem je pronájem webového prostoru - cca 2000,-
+* **TCO: 443 000,-**
 
 ## Financování
 Financování projektu bude realizováno pomocí grantů a sponzorů. Jedná se o neziskovou organizaci, které sama o sobě může mít pouze minimální příjmy.

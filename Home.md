@@ -3,7 +3,7 @@
 Jedná se o projekt na předmět Softwárové inženýrství na FEL ČVUT.
 
 ## Rozcestník
-* Oficiální stránky projektu: [librarius.cz](www.librarius.cz)
+* Oficiální stránky projektu: [librarius.cz](https://www.librarius.cz)
 * Úkoly jsou řešeny zde na githubu - [Issues](https://github.com/marekklement/Librarius/issues)
 * Dokumentace je řešena zde na githubu - [wiki](https://github.com/marekklement/Librarius/wiki)
 * Pro komunikaci s námi využijte prosím adresu: [support@librarius.cz](support@librarius.cz)

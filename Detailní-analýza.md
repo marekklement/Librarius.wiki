@@ -39,3 +39,4 @@ Systém umožní vytvořit hodnocení proběhlé transakce ze strany kupujícíh
 - Uplynutí ochranné lhůty 30 dnů
 
 Systém umožní prodávajícímu nahlásit transakci bez přijaté platby jako neúspěšnou a přidat k tomu komentář.
+- Uplynutí ochranné lhůty 14 dní

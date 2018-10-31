@@ -38,6 +38,4 @@ Systém umožní vytvořit hodnocení proběhlé transakce ze strany kupujícíh
 - Potvrzení o přijetí zboží
 - Uplynutí ochranné lhůty 30 dnů
 
-Systém umožní vytvořit hodnocení proběhlé transakce ze strany prodávajícího při splnění jedné z podmínek:
-- Potvrzení o přijetí platby
-- Uplynutí ochranné lhůty 30 dnů
+Systém umožní prodávajícímu nahlásit transakci bez přijaté platby jako neúspěšnou a přidat k tomu komentář.
